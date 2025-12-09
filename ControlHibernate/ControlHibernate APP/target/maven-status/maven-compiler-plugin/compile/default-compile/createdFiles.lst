@@ -1,0 +1,3 @@
+com\controlhibernate\model\TimeEntry.class
+com\controlhibernate\persistence\HibernateUtil.class
+com\controlhibernate\service\WeatherService.class
